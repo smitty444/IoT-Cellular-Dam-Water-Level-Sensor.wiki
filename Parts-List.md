@@ -1,4 +1,24 @@
+## Remote Monitoring System
+
+This table lists all the main components of the remote monitoring system. 
+
+| Component | Price (2022 USD) | Link to product |
+| --- | --- | --- |
+| Waterproof ABS housing 8.7 x 6.7 x 4.3 in | 27.89 | [Amazon](https://www.amazon.com/Zulkit-Waterproof-Electrical-Transparent-220x170x110/dp/B07RVN91WB/ref=sr_1_56?keywords=abs%2Bjunction%2Bbox&qid=1658844444&sr=8-56&th=1)
+| Arduino Mega | 20.99 | [Amazon](https://www.amazon.com/ELEGOO-ATmega2560-ATMEGA16U2-Projects-Compliant/dp/B01H4ZLZLQ/ref=sr_1_1_sspa?crid=3J754J8GB7MOE&keywords=arduino+mega+2560&qid=1658844524&sprefix=arduino+mega%2Caps%2C86&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFWU1ZZVkdXNU0yTEImZW5jcnlwdGVkSWQ9QTA5MTQ1MTMyV05CMVlTVFVVRU1EJmVuY3J5cHRlZEFkSWQ9QTA4NzI5MDdCNVpYUFFCWjJFNFUmd2lkZ2V0TmFtZT1zcF9hdGYmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl)
+| Botletics SIM7000A cellular shield | 65.00 | [Amazon](https://www.amazon.com/Botletics-SIM7000-Cellular-Antenna-SIM7000A/dp/B07H3XKNLH/ref=sr_1_1?crid=3EVAM03VYCXL0&keywords=botletics+sim7000&qid=1658844578&sprefix=botletics+sim%2Caps%2C74&sr=8-1)
+| 12V Li+ battery | 39.99 | [Amazon](https://www.amazon.com/TalentCell-Rechargeable-12000mAh-Multi-led-indicator/dp/B00ME3ZH7C/ref=sr_1_3?crid=1WXX125MYW8FY&keywords=talentcell+12v+24ah&qid=1658844620&sprefix=talentcell+12v%2Caps%2C76&sr=8-3)
+| PG11 waterproof cable glands | 8.99 | [Amazon](https://www.amazon.com/AMPELE-Plastic-Waterproof-Adjustable-Gaskets/dp/B08TCD5FPW/ref=sr_1_2_sspa?crid=25678EM09MST7&keywords=pg11+cable+gland&qid=1658844655&sprefix=pg11+%2Caps%2C75&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFMSEpKVzZJOTlLSE0mZW5jcnlwdGVkSWQ9QTAwNTY5NjYxMlFFU1pCUFE1TlRPJmVuY3J5cHRlZEFkSWQ9QTAyNzAyOTIxQ1RHSFFWS0hGVlRLJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==)
+| 3.7V LiPo celluar shield battery | 16.99 | [Amazon](https://www.amazon.com/EEMB-Battery-Rechargeable-Connector-Certified/dp/B08ZCQXFX4/ref=sr_1_1_sspa?crid=Z16YZZTM4QZ1&keywords=3.7v+lipo+battery&qid=1658844696&sprefix=3.7V+lipo%2Caps%2C76&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExQlNXSEpBVVFNUjdSJmVuY3J5cHRlZElkPUEwODI2OTU4MUxHVU5DR05XSjJPNyZlbmNyeXB0ZWRBZElkPUEwOTMzNjk2T0JVNkk0TEJDUzFTJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==)
+| 10W solar panel | 59.95 | [Amazon](https://www.amazon.com/SUNER-POWER-Waterproof-Battery-Maintainer/dp/B07N2PR267/ref=sr_1_4?crid=K0SOFPNSCSGB&keywords=suner+power+10+watt+solar+panel&qid=1658844753&sprefix=suner+power%2Caps%2C81&sr=8-4)
+| 25 ft pressure transducer cable | 22.98 | [Amazon](https://www.amazon.com/Electrical-Conductor-Stranded-Extension-Automotive/dp/B09SH59SJ7/ref=sr_1_1?crid=A3WZ4O0OG9W7&keywords=southwire+neoprene+18%2F3+awg&qid=1658844929&sprefix=southwire+seoprene+18%2F3+awg%2Caps%2C59&sr=8-1)
+| Hologram Global IoT SIM card and plan | 6 + 1.05/month | [Hologram](https://www.hologram.io/products/iot-sim-card)
+| Adafruit IO+ subscription | 10/month | [Adafruit IO](https://io.adafruit.com/)
+
 ## Datalogging PCB
+
+This table lists all of the components on the datalogging PCB. The PCB can be ordered by downloading the [v1.kicad_pcb](https://github.com/ARTS-Laboratory/IoT-Cellular-Dam-Water-Level-Sensor/tree/main/EDA/datalogger_board_v1) file and uploading to [OSH Park](https://oshpark.com/).
+
 | Component | PCB label | Price (2022 USD) | Link to product |
 | --- | --- | --- | --- |
 | Printed circuit board |   | 4.80 | [OSH Park](https://oshpark.com/)
@@ -17,6 +37,9 @@
 | 0.1 &#x03BC;F ceramic capacitors | C1, C2 | 2 x 0.12 | [Digikey](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL31B104KBCNNNC/3886675)
 
 ## Power PCB
+
+This table lists all of the components on the power PCB. The PCB can be ordered by downloading the [power_board_v1.kicad_pcb](https://github.com/ARTS-Laboratory/IoT-Cellular-Dam-Water-Level-Sensor/tree/main/EDA/power_board_v1/power_board_v1) file and uploading to [OSH Park](https://oshpark.com/).
+
 | Component | PCB label | Price (2022 USD) | Link to product |
 | --- | --- | --- | --- |
 | Power PCB |   | 4.23 | [OSH Park](https://oshpark.com/)
